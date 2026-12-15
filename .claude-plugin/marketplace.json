@@ -1,0 +1,12 @@
+{
+  "name": "metodo-fukuda",
+  "owner": { "name": "Método Fukuda" },
+  "description": "Plugins de Claude para alumnos del Método Fukuda.",
+  "plugins": [
+    {
+      "name": "metodo-fukuda-mentoring",
+      "source": "./plugins/metodo-fukuda-mentoring",
+      "description": "Investigador de nichos, desarrollador de avatares, generador de contenido y asistente de cierre para alumnos afiliados."
+    }
+  ]
+}

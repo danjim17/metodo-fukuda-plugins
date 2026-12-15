@@ -1,0 +1,211 @@
+id	nicho	subnicho	palabra_clave
+1	Cocina	Repostería	repostería
+2	Cocina	Panadería	panadería casera
+3	Cocina	Comida casera rápida	recetas fáciles y rápidas
+4	Cocina	Cocina saludable	recetas saludables
+5	Cocina	Loncheras escolares	loncheras saludables
+6	Cocina	Cocina para vender	comida para vender
+7	Cocina	Cocina regional o internacional	cocina internacional
+8	Cocina	Bebidas y coctelería	coctelería
+9	Mecánica	Mecánica de autos básica	mecánica automotriz
+10	Mecánica	Motos	mecánica de motos
+11	Mecánica	Diagnóstico electrónico (escáner)	escáner automotriz
+12	Mecánica	Electricidad automotriz	electricidad automotriz
+13	Mecánica	Bicicletas	mecánica de bicicletas
+14	Mecánica	Mantenimiento preventivo	mantenimiento de auto
+15	Mascotas	Adiestramiento de perros	adiestramiento canino
+16	Mascotas	Peluquería canina	peluquería canina
+17	Mascotas	Gatos	comportamiento de gatos
+18	Mascotas	Nutrición y dieta BARF	dieta BARF
+19	Mascotas	Cachorros primerizos	cachorro
+20	Mascotas	Aves y peces	acuario
+21	Relaciones	Reconquistar a la ex pareja	recuperar a tu ex
+22	Relaciones	Salvar el matrimonio	salvar tu matrimonio
+23	Relaciones	Seducción	seducción
+24	Relaciones	Comunicación de pareja	comunicación en pareja
+25	Relaciones	Superar una ruptura	superar una ruptura
+26	Relaciones	Amor propio y dependencia emocional	dependencia emocional
+27	Crecimiento personal	Autoestima	autoestima
+28	Crecimiento personal	Hábitos	hábitos
+29	Crecimiento personal	Oratoria	oratoria
+30	Crecimiento personal	Inteligencia emocional	inteligencia emocional
+31	Crecimiento personal	Liderazgo	liderazgo
+32	Crecimiento personal	Disciplina y motivación	disciplina
+33	Espiritualidad	Meditación	meditación
+34	Espiritualidad	Ley de atracción	ley de atracción
+35	Espiritualidad	Energía y chakras	chakras
+36	Espiritualidad	Gratitud y journaling	diario de gratitud
+37	Espiritualidad	Sanación interior	sanación interior
+38	Religión	Estudio bíblico	estudio bíblico
+39	Religión	Oración y devocionales	devocional
+40	Religión	Liderazgo de iglesia	liderazgo cristiano
+41	Religión	Ministerio de alabanza	ministerio de alabanza
+42	Religión	Educación cristiana para niños	escuela dominical
+43	Belleza	Uñas	uñas acrílicas
+44	Belleza	Cejas y pestañas	extensiones de pestañas
+45	Belleza	Maquillaje	curso de maquillaje
+46	Belleza	Cuidado de la piel	cuidado de la piel
+47	Belleza	Cabello y colorimetría	colorimetría
+48	Belleza	Barbería	barbería
+49	Belleza	Depilación	depilación
+50	Salud	Dolor de espalda y postura	dolor de espalda
+51	Salud	Gastritis	gastritis
+52	Salud	Diabetes	diabetes
+53	Salud	Presión alta	presión alta
+54	Salud	Sueño	insomnio
+55	Salud	Salud hormonal femenina	menopausia
+56	Salud	Remedios naturales	remedios naturales
+57	Manualidades y hobbies	Velas	velas artesanales
+58	Manualidades y hobbies	Jabones	jabones artesanales
+59	Manualidades y hobbies	Crochet	crochet
+60	Manualidades y hobbies	Macramé	macramé
+61	Manualidades y hobbies	Resina	resina epóxica
+62	Manualidades y hobbies	Sublimación	sublimación
+63	Manualidades y hobbies	Globos	decoración con globos
+64	Manualidades y hobbies	Bisutería	bisutería
+65	Dinero	Finanzas personales	finanzas personales
+66	Dinero	Salir de deudas	salir de deudas
+67	Dinero	Inversión	invertir
+68	Dinero	Trading	trading
+69	Dinero	Afiliados	marketing de afiliados
+70	Dinero	Ingresos extra	ingresos extra
+71	Fitness	Bajar de peso en casa	bajar de peso
+72	Fitness	Glúteos y tonificación	glúteos
+73	Fitness	Calistenia	calistenia
+74	Fitness	Fitness posparto	abdomen posparto
+75	Fitness	Mayores de 50	ejercicios para mayores
+76	Fitness	Rutinas con mancuernas	rutina con mancuernas
+77	Nutrición y dietas	Keto	dieta keto
+78	Nutrición y dietas	Ayuno intermitente	ayuno intermitente
+79	Nutrición y dietas	Vegana	recetas veganas
+80	Nutrición y dietas	Antiinflamatoria	dieta antiinflamatoria
+81	Nutrición y dietas	Para deportistas	nutrición deportiva
+82	Nutrición y dietas	Alimentación consciente	alimentación consciente
+83	Maternidad y embarazo	Embarazo saludable	embarazo
+84	Maternidad y embarazo	Lactancia	lactancia materna
+85	Maternidad y embarazo	Sueño del bebé	sueño del bebé
+86	Maternidad y embarazo	Alimentación complementaria	alimentación complementaria
+87	Maternidad y embarazo	Posparto	posparto
+88	Crianza	Disciplina positiva	disciplina positiva
+89	Crianza	Rabietas	rabietas
+90	Crianza	Adolescentes	hijos adolescentes
+91	Crianza	Niños con TDAH	TDAH
+92	Crianza	Estimulación temprana	estimulación temprana
+93	Crianza	Límites y pantallas	niños y pantallas
+94	Idiomas	Inglés para viajar	inglés para viajar
+95	Idiomas	Inglés para el trabajo	inglés para el trabajo
+96	Idiomas	Inglés para niños	inglés para niños
+97	Idiomas	Portugués	aprender portugués
+98	Idiomas	Francés	aprender francés
+99	Idiomas	Preparación TOEFL o IELTS	TOEFL
+100	Educación escolar	Matemáticas	matemáticas
+101	Educación escolar	Lectura y escritura	lectoescritura
+102	Educación escolar	Examen de admisión	examen de admisión
+103	Educación escolar	Técnicas de estudio	técnicas de estudio
+104	Educación escolar	Homeschooling	homeschooling
+105	Tecnología	Excel	curso de Excel
+106	Tecnología	Programación desde cero	programación desde cero
+107	Tecnología	Computación básica	computación básica
+108	Tecnología	Ciberseguridad	ciberseguridad
+109	Tecnología	Reparación de celulares	reparación de celulares
+110	Diseño digital	Canva	Canva
+111	Diseño digital	Photoshop	Photoshop
+112	Diseño digital	Edición de video	edición de video
+113	Diseño digital	Fotografía con celular	fotografía con celular
+114	Diseño digital	Diseño de logos	diseño de logos
+115	Diseño digital	Ilustración digital	ilustración digital
+116	Música	Guitarra	aprender guitarra
+117	Música	Piano	aprender piano
+118	Música	Canto	clases de canto
+119	Música	Producción musical	producción musical
+120	Música	Batería	aprender batería
+121	Música	Ukelele	ukelele
+122	Arte y dibujo	Dibujo a lápiz	dibujo a lápiz
+123	Arte y dibujo	Acuarela	acuarela
+124	Arte y dibujo	Lettering	lettering
+125	Arte y dibujo	Dibujo de anime	dibujar anime
+126	Arte y dibujo	Retrato	dibujo de retrato
+127	Arte y dibujo	Pintura al óleo	pintura al óleo
+128	Moda y costura	Costura desde cero	costura
+129	Moda y costura	Patronaje	patronaje
+130	Moda y costura	Ropa infantil	ropa infantil
+131	Moda y costura	Asesoría de imagen	asesoría de imagen
+132	Moda y costura	Bordado	bordado
+133	Hogar	Organización y orden	organización del hogar
+134	Hogar	Limpieza	limpieza del hogar
+135	Hogar	Decoración	decoración de interiores
+136	Hogar	Minimalismo	minimalismo
+137	Hogar	Ahorro en el hogar	ahorrar dinero en casa
+138	Jardinería	Huerto en casa	huerto en casa
+139	Jardinería	Plantas de interior	plantas de interior
+140	Jardinería	Suculentas	suculentas
+141	Jardinería	Bonsái	bonsái
+142	Jardinería	Compostaje	compostaje
+143	Jardinería	Hidroponía	hidroponía
+144	Oficios y construcción	Electricidad domiciliaria	electricidad residencial
+145	Oficios y construcción	Gasfitería	plomería
+146	Oficios y construcción	Carpintería	carpintería
+147	Oficios y construcción	Drywall	drywall
+148	Oficios y construcción	Refrigeración y aire acondicionado	refrigeración y aire acondicionado
+149	Oficios y construcción	Soldadura	soldadura
+150	Agricultura y animales de crianza	Cuyes	crianza de cuyes
+151	Agricultura y animales de crianza	Gallinas ponedoras	gallinas ponedoras
+152	Agricultura y animales de crianza	Apicultura	apicultura
+153	Agricultura y animales de crianza	Porcinos	crianza de cerdos
+154	Agricultura y animales de crianza	Piscicultura	piscicultura
+155	Deportes	Ajedrez	ajedrez
+156	Deportes	Fútbol (entrenamiento)	entrenamiento de fútbol
+157	Deportes	Pesca	pesca
+158	Deportes	Tenis	tenis
+159	Deportes	Natación	aprender a nadar
+160	Deportes	Running	running
+161	Viajes	Viajar barato	viajar barato
+162	Viajes	Mochileros	mochilero
+163	Viajes	Trabajar viajando	nómada digital
+164	Viajes	Puntos y millas	millas
+165	Viajes	Visas	visa americana
+166	Bodas y eventos	Organizar una boda	organizar una boda
+167	Bodas y eventos	Decoración de eventos	decoración de eventos
+168	Bodas y eventos	Wedding planner	wedding planner
+169	Bodas y eventos	Fiestas infantiles	fiestas infantiles
+170	Empleo y carrera	CV y LinkedIn	currículum
+171	Empleo y carrera	Entrevistas	entrevista de trabajo
+172	Empleo y carrera	Oposiciones o concursos públicos	oposiciones
+173	Empleo y carrera	Trabajar desde casa	trabajar desde casa
+174	Empleo y carrera	Cambio de carrera	cambiar de carrera
+175	Productividad y estudio	Gestión del tiempo	gestión del tiempo
+176	Productividad y estudio	Memoria y lectura rápida	lectura rápida
+177	Productividad y estudio	Notion	Notion
+178	Productividad y estudio	Procrastinación	procrastinación
+179	Salud mental	Ansiedad	ansiedad
+180	Salud mental	Estrés laboral	estrés laboral
+181	Salud mental	Duelo	duelo
+182	Salud mental	Mindfulness	mindfulness
+183	Esoterismo	Tarot	tarot
+184	Esoterismo	Astrología	astrología
+185	Esoterismo	Numerología	numerología
+186	Esoterismo	Feng shui	feng shui
+187	Esoterismo	Registros akáshicos	registros akáshicos
+188	Adultos mayores	Cuidado de familiares	cuidado del adulto mayor
+189	Adultos mayores	Alzhéimer (para cuidadores)	alzheimer
+190	Adultos mayores	Tecnología para mayores	celular para adultos mayores
+191	Adultos mayores	Actividad física	ejercicios para adultos mayores
+192	Seguridad y defensa personal	Defensa personal para mujeres	defensa personal
+193	Seguridad y defensa personal	Seguridad del hogar	seguridad del hogar
+194	Seguridad y defensa personal	Seguridad digital	seguridad digital
+195	Inteligencia artificial y automatización	ChatGPT para el trabajo	ChatGPT
+196	Inteligencia artificial y automatización	IA para negocios	inteligencia artificial para negocios
+197	Inteligencia artificial y automatización	Automatizaciones sin código	automatizaciones
+198	Inteligencia artificial y automatización	Imágenes con IA	imágenes con IA
+199	Bienes raíces	Agente inmobiliario	agente inmobiliario
+200	Bienes raíces	Invertir en inmuebles	invertir en bienes raíces
+201	Bienes raíces	Alquiler vacacional (Airbnb)	Airbnb
+202	Bienes raíces	Comprar la primera casa	comprar casa
+203	Emprendimiento y marketing digital	Instagram para negocios	Instagram para negocios
+204	Emprendimiento y marketing digital	Tráfico pago	Facebook Ads
+205	Emprendimiento y marketing digital	Tienda online	tienda online
+206	Emprendimiento y marketing digital	Marca personal	marca personal
+207	Emprendimiento y marketing digital	Copywriting	copywriting
+208	Sexualidad	Vida íntima en pareja	vida sexual en pareja
+209	Sexualidad	Educación sexual	educación sexual
+210	Sexualidad	Libido	libido

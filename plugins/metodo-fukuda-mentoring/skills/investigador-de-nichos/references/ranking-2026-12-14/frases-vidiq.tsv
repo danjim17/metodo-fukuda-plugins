@@ -1,0 +1,393 @@
+n	nicho_num	subnicho_id	frase	volume	competition	busquedas_mes	crecimiento	top_mercados	nota
+1	1	1	como hacer pasteles	53	28	3833	null	none	
+2	1	1	curso de reposteria	0	31	<750	null	none	
+3	1	2	pan casero	75	46	112568	null	UY 17%, CL 14%, MX 9%	
+4	1	2	como hacer pan	0	43	<750	null	none	
+5	1	3	recetas faciles	77	49	141895	null	ES 32%, AR 16%, EC 9%	
+6	1	4	recetas saludables	71	48	58443	+45.7%	ES 32%, CO 21%, AR 16%	
+7	1	5	loncheras para niños	0	43	<750	null	none	
+8	1	6	comida para vender desde casa	0	26	<750	null	none	
+9	1	7	comida peruana	75	59	109780	null	PE 57%, AR 14%, ES 14%	
+10	1	8	cocteles faciles	0	35	<750	null	none	
+11	2	9	mecanica automotriz	70	51	52168	-39.5%	CO 29%, MX 18%, BO 12%	
+12	2	9	curso de mecanica automotriz	0	46	<750	null	none	
+13	2	9	fallas de motor	0	41	<750	null	none	
+14	2	10	mecanica de motos	66	25	28108	-54.4%	AR 30%, BR 20%, MX 10%	
+15	2	10	reparacion de motos	0	23	<750	null	none	
+16	2	11	como usar escaner automotriz	0	14	<750	null	none	
+17	2	12	curso de electricidad automotriz	0	34	<750	null	none	
+18	2	13	reparar bicicleta	0	22	<750	null	none	
+19	2	14	cambio de aceite	74	40	92204	-85.4%	MX 19%, ES 19%, CO 16%	
+20	2	14	mantenimiento de carro	0	30	<750	null	none	
+21	3	15	como educar a un perro	0	42	<750	null	none	
+22	3	15	adiestramiento de perros	55	27	4745	null	none	
+23	3	16	como bañar a un perro	53	51	3664	null	none	
+24	3	16	corte de pelo para perros	0	34	<750	null	none	
+25	3	17	como cuidar a un gato	0	48	<750	null	none	
+26	3	18	comida casera para perros	60	44	9710	+89.4%	none	
+27	3	19	como cuidar un cachorro	0	44	<750	null	none	
+28	3	19	como educar a un cachorro	61	43	11891	null	none	
+29	3	20	como cuidar peces	0	26	<750	null	none	
+30	3	20	pecera	0	49	<750	-37%	none	
+31	4	21	como recuperar a mi ex	0	59	<750	null	none	
+32	4	21	volver con mi ex	0	57	<750	null	none	
+33	4	22	como salvar mi matrimonio	0	45	<750	null	none	
+34	4	22	crisis de pareja	0	40	<750	null	none	
+35	4	23	como enamorar a una mujer	63	38	16291	+81.9%	none	
+36	4	23	como conquistar a un hombre	0	45	<750	null	none	
+37	4	24	problemas de pareja	63	40	17801	-38.2%	none	
+38	4	24	como mejorar la relacion de pareja	53	41	3774	null	none	
+39	4	25	como olvidar a alguien	52	49	3191	null	none	
+40	4	26	amor propio	79	67	184887	null	CO 19%, ES 17%, MX 14%	
+41	5	27	como subir la autoestima	0	32	<750	null	none	
+42	5	27	desarrollo personal	86	49	559179	null	ES 32%, MX 10%, CO 10%	
+43	5	28	como crear habitos	64	41	19280	-33.1%	none	
+44	5	29	como hablar en publico	70	46	47466	+42%	EC 20%, ES 20%, AR 13%	
+45	5	29	miedo a hablar en publico	0	54	<750	null	none	
+46	5	30	como controlar mis emociones	56	44	5306	null	none	
+47	5	31	como ser un buen lider	58	36	8112	+91%	none	
+48	5	32	como ser disciplinado	77	53	138786	null	ES 20%, AR 14%, EC 10%	
+49	5	32	motivacion	93	56	1610371	null	ES 21%, PE 15%, CO 11%	
+50	5	27	autoestima baja	65	42	22565	null	none	
+51	6	33	meditacion guiada	84	65	404102	null	ES 24%, US 22%, MX 19%	
+52	6	33	meditacion para dormir	78	56	169076	null	ES 29%, MX 27%, AR 8%	
+53	6	34	ley de atraccion dinero	0	30	<750	null	none	
+54	6	34	como manifestar	76	40	115208	null	BR 41%, MX 12%, PE 10%	
+55	6	34	afirmaciones positivas	78	49	162967	+46.2%	ES 18%, PE 13%, MX 11%	
+56	6	35	reiki	92	39	1405950	null	IN 18%, US 16%, BR 14%	
+57	6	36	journaling	89	54	891687	null	US 27%, IN 13%, ES 6%	
+58	6	37	sanar heridas de la infancia	64	45	18347	+96.1%	none	
+59	6	37	niño interior	72	46	64684	-66.5%	MX 29%, CO 29%, ES 19%	
+60	6	37	oracion de sanacion	70	51	47847	-69%	MX 27%, VN 13%, CO 13%	
+61	7	38	estudio biblico	71	47	53172	+39.6%	CO 23%, MX 15%, ES 15%	
+62	7	38	como estudiar la biblia	55	39	5217	null	none	
+63	7	38	biblia	100	38	5366969	null	BR 38%, ES 10%, CO 8%	
+64	7	39	oracion de la mañana	86	82	586152	null	US 37%, CO 15%, BR 8%	
+65	7	39	devocional diario	70	77	48515	null	BR 75%, VN 8%, PE 8%	
+66	7	39	salmo 91	90	65	1054113	null	BR 59%, VN 9%, CO 5%	
+67	7	40	predicas cristianas	72	64	69643	-44.3%	CO 30%, PE 17%, EC 13%	
+68	7	41	como dirigir alabanza	0	26	<750	null	none	
+69	7	42	historias biblicas para niños	69	41	40755	-77.8%	CO 30%, CL 20%, PE 20%	
+70	7	42	escuela dominical	0	42	<750	null	none	
+71	8	43	uñas acrilicas	0	59	<750	null	none	
+72	8	43	uñas de gel	0	43	<750	null	none	
+73	8	43	curso de uñas	0	31	<750	+46.1%	none	
+74	8	44	lifting de pestañas	0	41	<750	null	none	
+75	8	44	diseño de cejas	0	29	<750	null	none	
+76	8	45	maquillaje paso a paso	0	44	<750	null	none	
+77	8	46	rutina de skincare	66	55	25963	null	none	
+78	8	47	como teñir el cabello	0	23	<750	null	none	
+79	8	48	cortes de cabello hombre	0	37	<750	null	none	
+80	8	49	depilacion con cera	0	45	<750	null	none	
+81	9	50	ejercicios para dolor de espalda	62	41	13412	null	none	
+82	9	50	dolor de ciatica	0	44	<750	null	none	
+83	9	51	como curar la gastritis	0	54	<750	null	none	
+84	9	52	dieta para diabeticos	0	52	<750	null	none	
+85	9	53	como bajar la presion	0	53	<750	null	none	
+86	9	54	como dormir rapido	62	40	14517	-50.5%	none	
+87	9	55	menopausia sintomas	0	44	<750	null	none	
+88	9	55	ovario poliquistico	0	66	<750	null	none	
+89	9	56	remedios caseros	75	56	105721	null	ES 21%, MX 12%, DO 12%	
+90	9	56	remedios caseros para la tos	59	43	9537	null	none	
+91	10	57	como hacer velas	67	40	29511	+63.8%	none	
+92	10	58	como hacer jabon	0	31	<750	null	none	
+93	10	59	tejido a crochet	0	44	<750	null	none	
+94	10	59	amigurumi	88	43	740088	null	BR 31%, UY 9%, TR 7%	
+95	10	60	macrame	85	53	463963	-38.4%	BR 28%, US 16%, IN 8%	
+96	10	61	manualidades con resina	0	24	<750	null	none	
+97	10	62	como sublimar tazas	65	20	24383	null	none	
+98	10	63	arreglos con globos	0	42	<750	null	none	
+99	10	64	como hacer pulseras	0	39	<750	null	none	
+100	10	0	manualidades para vender	60	38	10119	null	none	
+101	11	65	educacion financiera	77	43	154992	null	ES 19%, MX 15%, PE 13%	
+102	11	65	como ahorrar dinero	75	42	110524	+50.2%	MX 18%, ES 18%, CO 13%	
+103	11	66	como salir de deudas	71	53	59032	-61.4%	US 21%, PE 11%, AR 11%	
+104	11	67	como invertir mi dinero	70	48	49235	null	VE 19%, AR 19%, CO 13%	
+105	11	67	bolsa de valores	83	62	347438	null	BR 31%, US 13%, CO 10%	
+106	11	68	forex	100	50	6823683	null	IN 19%, PK 19%, BD 7%	
+107	11	68	criptomonedas	85	64	462068	null	ES 28%, AR 13%, CO 12%	
+108	11	69	como ganar dinero con hotmart	0	45	<750	null	none	
+109	11	70	como ganar dinero desde casa	69	58	40039	null	none	
+110	11	70	como ganar dinero por internet	73	59	74490	+58.7%	ES 29%, PE 21%, CO 13%	
+111	12	71	como bajar de peso rapido	71	39	57717	-87.8%	MX 59%, PE 12%, AR 6%	
+112	12	71	ejercicios para bajar de peso en casa	61	47	12761	null	none	
+113	12	71	abdomen plano	0	60	<750	null	none	
+114	12	72	ejercicios para gluteos	70	53	50822	-52.4%	PE 19%, CL 13%, CO 13%	
+115	12	73	calistenia para principiantes	71	54	61147	null	ES 25%, AR 15%, CO 15%	
+116	12	74	ejercicios despues del parto	0	33	<750	null	none	
+117	12	74	diastasis abdominal	64	44	20314	null	none	
+118	12	75	ejercicios para mujeres de 50	0	41	<750	null	none	
+119	12	76	rutina de gimnasio	69	40	41488	null	none	
+120	12	76	rutina con mancuernas en casa	69	49	44544	+52.8%	EC 27%, DO 18%, CO 18%	
+121	13	77	recetas keto	61	45	11963	null	none	
+122	13	77	dieta cetogenica	66	58	27306	-62.9%	none	
+123	13	78	ayuno intermitente para principiantes	59	43	8561	null	none	
+124	13	79	comida vegana	64	41	18593	null	none	
+125	13	79	recetas veganas faciles	0	49	<750	null	none	
+126	13	80	alimentos antiinflamatorios	62	53	13661	null	none	
+127	13	81	que comer antes de entrenar	0	42	<750	null	none	
+128	13	81	proteina	83	69	374906	null	BR 30%, ES 23%, MX 12%	
+129	13	82	alimentacion saludable	67	44	32645	null	none	
+130	13	82	como comer sano	0	37	<750	null	none	
+131	14	87	recuperacion posparto	0	43	<750	null	none	
+132	14	87	depresion posparto	0	42	<750	null	none	
+133	15	88	como educar a mis hijos	0	42	<750	null	none	
+134	15	88	crianza respetuosa	63	50	17090	+94.7%	none	
+135	15	89	berrinches	0	65	<750	null	none	
+136	15	89	como controlar las rabietas	0	35	<750	null	none	
+137	15	90	como hablar con mi hijo adolescente	0	34	<750	null	none	
+138	15	90	hijos adolescentes rebeldes	54	41	3854	null	none	
+139	15	91	tdah en niños	62	45	13501	null	none	
+140	15	92	actividades para bebes	0	33	<750	null	none	
+141	15	93	niños y celulares	0	42	<750	null	none	
+142	15	93	como poner limites a los hijos	0	47	<750	null	none	
+143	16	94	frases en ingles para viajar	0	47	<750	null	none	
+144	16	95	ingles de negocios	63	44	16703	+98.9%	none	
+145	16	95	entrevista de trabajo en ingles	64	52	19852	+59.6%	none	
+146	16	96	canciones en ingles para niños	0	40	<750	null	none	
+147	16	97	portugues para principiantes	0	33	<750	null	none	
+148	16	98	frances para principiantes	0	36	<750	null	none	
+149	16	99	como aprobar el toefl	0	9	<750	null	none	
+150	16	0	aprender ingles	88	62	810805	null	BR 38%, CO 12%, ES 10%	
+151	16	0	ingles desde cero	74	55	94909	null	PE 32%, CO 20%, ES 8%	
+152	16	0	ingles basico	73	52	76761	null	BR 38%, PE 17%, DO 13%	
+153	17	100	matematicas basicas	0	38	<750	null	none	
+154	17	100	algebra	95	71	2443400	null	IN 39%, US 12%, PK 7%	
+155	17	101	como enseñar a leer a un niño	60	44	9990	null	none	
+156	17	101	ortografia	77	67	135699	-39%	BR 81%, CO 8%, PE 2%	
+157	17	102	preguntas de examen de admision	0	64	<750	null	none	
+158	17	102	razonamiento matematico	72	41	68846	-47.2%	PE 71%, MX 10%, EC 10%	
+159	17	103	como estudiar para un examen	67	25	32142	null	none	
+160	17	103	como estudiar	84	38	397870	null	ES 29%, PE 19%, MX 12%	
+161	17	104	homeschool en español	0	13	<750	null	none	
+162	17	101	caligrafia	77	35	135199	+33.7%	BR 57%, CO 7%, PE 7%	
+163	18	105	excel basico	75	42	107579	null	BR 32%, CO 16%, AR 8%	
+164	18	105	tablas dinamicas	68	59	33499	-57.7%	MX 25%, PE 25%, ES 17%	
+165	18	105	power bi	94	64	1960612	null	IN 37%, BR 8%, US 6%	
+166	18	106	python desde cero	78	52	176806	+70.2%	ES 24%, PE 22%, CO 16%	
+167	18	106	aprender a programar	74	56	93617	null	ES 19%, PE 13%, BR 13%	
+168	18	107	como usar la computadora	0	32	<750	null	none	
+169	18	107	word basico	54	23	4080	null	none	
+170	18	108	hacking etico	72	53	65753	null	ES 45%, CL 18%, CO 14%	
+171	18	109	como cambiar pantalla de celular	61	14	11415	null	none	
+172	18	109	curso de reparacion de celulares	57	27	6261	null	none	
+173	19	110	diseño en canva	67	19	28848	-69.5%	none	
+174	19	111	como editar fotos en photoshop	62	21	14491	null	none	
+175	19	112	como editar videos	95	31	2314281	null	BR 48%, ES 9%, MX 8%	
+176	19	112	capcut tutorial	99	28	4588056	null	IN 14%, BD 10%, PK 10%	
+177	19	113	como tomar buenas fotos con el celular	0	38	<750	null	none	
+178	19	113	como editar fotos	77	26	141999	-33.8%	BR 37%, CO 18%, MX 10%	
+179	19	114	como hacer un logo	74	41	88217	-57%	none	
+180	19	115	dibujo digital	69	49	45241	null	ES 23%, VE 15%, PE 15%	
+181	19	115	procreate	91	61	1263330	null	US 20%, IN 10%, VN 7%	
+182	19	0	diseño grafico	79	28	197918	-45.3%	PE 33%, ES 21%, EC 7%	
+183	20	116	acordes de guitarra	74	48	90692	-48%	BR 28%, ES 17%, MX 14%	
+184	20	116	guitarra para principiantes	74	43	84941	null	CL 19%, MX 15%, PE 11%	
+185	20	117	piano para principiantes	0	35	<750	null	none	
+186	20	117	teclado	100	68	5558863	null	BR 64%, ES 6%, MX 6%	
+187	20	118	como cantar mejor	61	50	11711	null	none	
+188	20	118	tecnicas de canto	0	39	<750	null	none	
+189	20	119	como hacer beats	81	31	285966	null	AR 21%, ES 18%, MX 17%	
+190	20	119	fl studio	100	73	20867772	null	US 19%, IN 9%, BR 6%	
+191	20	120	bateria para principiantes	0	37	<750	null	none	
+192	20	121	ukelele para principiantes	58	37	7543	null	none	
+193	21	122	como dibujar	87	62	721977	null	MX 19%, CO 15%, ES 14%	
+194	21	122	dibujos faciles	64	41	19709	null	none	
+195	21	123	acuarela para principiantes	0	29	<750	null	none	
+196	21	124	lettering facil	0	32	<750	null	none	
+197	21	125	como dibujar anime	72	25	71570	null	MX 20%, ES 15%, DO 15%	
+198	21	126	como dibujar un rostro	60	43	10593	null	none	
+199	21	126	dibujo realista	67	29	33243	+101.4%	none	
+200	21	127	como pintar al oleo	0	31	<750	null	none	
+201	21	127	pintura acrilica	0	36	<750	null	none	
+202	21	0	pintura	92	50	1399409	null	BR 55%, MX 9%, ES 6%	
+203	22	128	como coser a mano	60	26	11273	null	none	
+204	22	128	maquina de coser	74	38	97112	null	MX 16%, ES 16%, CO 13%	
+205	22	128	costura facil	57	49	6178	null	none	
+206	22	129	como hacer patrones de ropa	0	27	<750	null	none	
+207	22	129	como hacer un vestido	0	33	<750	null	none	
+208	22	130	como hacer ropa para bebe	0	37	<750	null	none	
+209	22	131	como vestir bien	62	39	14232	-49.2%	none	
+210	22	131	colorimetria personal	0	28	<750	null	none	
+211	22	132	bordado a mano	60	33	11250	-33.7%	none	
+212	22	132	bordado mexicano	0	38	<750	null	none	
+213	23	133	como organizar mi casa	0	44	<750	null	none	
+214	23	133	como organizar el closet	0	41	<750	null	none	
+215	23	133	orden y limpieza	61	40	12552	null	none	
+216	23	134	tips de limpieza	0	36	<750	null	none	
+217	23	134	como limpiar	89	56	952818	null	ES 21%, MX 17%, AR 15%	
+218	23	135	ideas para decorar	0	59	<750	null	none	
+219	23	135	decoracion de sala	0	32	<750	null	none	
+220	23	136	vida minimalista	0	55	<750	null	none	
+221	23	137	como ahorrar en casa	0	41	<750	null	none	
+222	23	137	recetas economicas	60	54	9788	null	none	
+223	24	138	como sembrar	71	49	58101	+70.7%	US 17%, CL 11%, VE 11%	
+224	24	138	huerto casero	0	35	<750	null	none	
+225	24	138	como germinar semillas	0	50	<750	null	none	
+226	24	139	plantas de interior faciles	0	29	<750	null	none	
+227	24	139	cuidado de plantas	0	41	<750	null	none	
+228	24	140	como reproducir suculentas	0	48	<750	null	none	
+229	24	141	como cuidar un bonsai	0	15	<750	null	none	
+230	24	142	como hacer compost	59	51	8477	null	none	
+231	24	143	hidroponia casera	0	29	<750	null	none	
+232	24	0	jardineria	71	27	59012	+43.4%	ES 22%, AR 22%, CL 17%	
+233	25	144	instalacion electrica	0	32	<750	null	none	
+234	25	144	como instalar un tomacorriente	0	50	<750	null	none	
+235	25	145	gasfiteria	0	45	<750	null	none	
+236	25	145	como destapar un desague	0	30	<750	null	none	
+237	25	146	como hacer muebles	0	30	<750	null	none	
+238	25	146	muebles de melamina	0	32	<750	null	none	
+239	25	147	como instalar drywall	62	26	13923	null	none	
+240	25	148	carga de gas aire acondicionado	0	22	<750	null	none	
+241	25	148	refrigeracion	77	43	135075	-35.8%	ES 24%, PE 17%, CO 15%	
+242	25	149	soldadura para principiantes	61	42	11315	null	none	
+243	26	150	cuyes	0	47	<750	null	none	
+244	26	150	cuy	76	60	121428	null	PE 26%, ID 21%, MX 12%	
+245	26	151	crianza de gallinas	59	29	9289	null	none	
+246	26	151	pollos de engorde	68	44	35917	-44.5%	none	
+247	26	152	como empezar en la apicultura	0	10	<750	null	none	
+248	26	153	cerdos	77	64	140017	+53.7%	ES 21%, CO 16%, VN 12%	
+249	26	154	crianza de tilapia	0	16	<750	null	none	
+250	26	154	estanque de peces	0	28	<750	null	none	
+251	26	0	agricultura	80	55	243205	null	BR 27%, VN 12%, ES 12%	
+252	26	0	ganaderia	74	52	90422	null	ES 28%, CO 28%, US 11%	
+253	27	155	aprender ajedrez	70	30	51331	+149.1%	MX 14%, US 14%, ES 14%	
+254	27	155	aperturas de ajedrez	70	54	50074	+109.5%	AR 20%, PE 20%, ES 20%	
+255	27	156	ejercicios de futbol	0	45	<750	null	none	
+256	27	156	entrenamiento de futbol para niños	0	19	<750	null	none	
+257	27	157	pesca en rio	0	48	<750	null	none	
+258	27	157	nudos de pesca	0	null	<750	null	none	
+259	27	158	clases de tenis	0	24	<750	null	none	
+260	27	159	como nadar	71	41	61220	null	BR 30%, PE 20%, ES 15%	
+261	27	159	natacion	74	54	94551	-60.7%	ES 38%, MX 21%, AR 14%	
+262	27	160	como correr mas rapido	66	39	25846	-57.4%	none	
+263	28	161	viajes baratos	63	31	16740	null	none	
+264	28	161	vuelos baratos	69	43	39285	-56.4%	ES 33%, CO 17%, AR 17%	
+265	28	162	viajar solo	64	50	19496	-46.9%	none	
+266	28	162	mochilear	0	39	<750	null	none	
+267	28	163	trabajar viajando	0	26	<750	null	none	
+268	28	163	trabajo remoto	78	45	157122	null	CO 31%, VE 13%, AR 12%	
+269	28	164	como acumular millas	0	16	<750	null	none	
+270	28	165	entrevista visa americana	0	27	<750	null	none	
+271	28	165	como sacar la visa americana	0	28	<750	null	none	
+272	28	0	viajar a europa	61	48	13178	null	none	
+273	29	166	como organizar una boda	0	20	<750	null	none	
+274	29	166	boda economica	0	12	<750	null	none	
+275	29	167	decoracion de fiestas	0	22	<750	null	none	
+276	29	167	decoracion de mesas	0	17	<750	null	none	
+277	29	168	organizadora de bodas	0	50	<750	null	none	
+278	29	168	organizacion de eventos	0	24	<750	null	none	
+279	29	169	cumpleaños infantil	0	48	<750	null	none	
+280	29	169	decoracion de cumpleaños	0	48	<750	null	none	
+281	29	169	candy bar	75	55	104879	+82.3%	US 30%, PK 19%, VN 8%	
+282	29	0	boda	93	79	1749709	null	MX 14%, ES 11%, VN 10%	
+283	30	170	como hacer un curriculum	72	19	71781	+43.7%	AR 23%, VE 14%, ES 14%	
+284	30	170	linkedin	100	56	6063816	null	IN 27%, BD 13%, PK 11%	
+285	30	171	preguntas de entrevista de trabajo	59	30	8823	null	none	
+286	30	171	como pasar una entrevista de trabajo	0	45	<750	null	none	
+287	30	172	oposiciones	76	30	129444	null	ES 93%, NL 2%, US 2%	
+288	30	172	temario oposiciones	0	16	<750	null	none	
+289	30	173	trabajos desde casa	69	35	44475	+47.3%	CO 42%, PE 25%, CL 17%	
+290	30	173	trabajo online	0	37	<750	null	none	
+291	30	174	que estudiar	76	54	132984	null	ES 23%, PE 17%, AR 17%	
+292	30	0	como conseguir trabajo	74	47	93814	+76.4%	AR 45%, ES 13%, CO 10%	
+293	31	175	como organizar mi tiempo	70	30	49004	-37.7%	MX 38%, CO 15%, ES 15%	
+294	31	175	agenda	93	65	1630608	null	BR 26%, US 11%, GB 9%	
+295	31	175	metodo pomodoro	69	14	40316	null	AR 30%, PE 20%, CR 10%	
+296	31	176	como memorizar rapido	62	41	14588	-35.5%	none	
+297	31	176	tecnicas de memoria	0	30	<750	null	none	
+298	31	177	notion en español	0	29	<750	null	none	
+299	31	178	como dejar de procrastinar	72	48	71064	null	ES 37%, AR 21%, PE 11%	
+300	31	0	productividad	84	51	432981	null	ES 32%, CO 12%, AR 11%	
+301	31	0	como concentrarse	64	42	19562	+32.9%	none	
+302	31	0	como estudiar rapido	56	31	5339	null	none	
+303	32	179	como controlar la ansiedad	61	40	11439	null	none	
+304	32	179	ataques de panico	66	57	26383	+98.4%	none	
+305	32	180	burnout	95	70	2373719	null	US 21%, BR 9%, IN 7%	
+306	32	180	estres	82	58	317832	null	ES 20%, MX 14%, AR 13%	
+307	32	181	como superar la muerte de un ser querido	0	49	<750	null	none	
+308	32	181	como superar un duelo	0	40	<750	null	none	
+309	32	182	atencion plena	0	49	<750	null	none	
+310	32	0	depresion	85	57	499072	null	ES 16%, MX 15%, AR 12%	
+311	32	0	salud mental	80	55	225377	null	ES 23%, CO 20%, AR 11%	
+312	32	0	autocuidado	69	46	44735	-67.8%	BR 57%, AR 14%, CO 14%	
+313	33	183	tarot del amor	0	30	<750	null	none	
+314	33	183	como leer el tarot	0	17	<750	null	none	
+315	33	184	carta astral	62	49	14229	-49.4%	none	
+316	33	184	horoscopo	79	73	189733	null	CO 17%, CL 16%, BR 11%	
+317	33	185	numero de vida	0	45	<750	null	none	
+318	33	186	como atraer dinero feng shui	0	null	<750	null	none	
+319	33	187	vidas pasadas	73	71	82646	-33.6%	ES 36%, AR 21%, CO 11%	
+320	33	0	rituales	79	57	204417	null	ES 31%, MX 19%, VN 13%	
+321	33	0	limpieza energetica	71	40	58188	-75.5%	CO 32%, US 16%, AR 11%	
+322	33	0	brujeria	82	67	322272	null	MX 20%, ES 16%, US 11%	
+323	34	188	cuidado del adulto mayor	54	24	4110	null	none	
+324	34	188	cuidador de adultos mayores	0	47	<750	null	none	
+325	34	189	demencia senil	0	45	<750	null	none	
+326	34	189	como cuidar a una persona con alzheimer	0	16	<750	null	none	
+327	34	189	estimulacion cognitiva	0	29	<750	null	none	
+328	34	190	como usar whatsapp	79	35	181873	null	BR 72%, US 6%, MX 6%	
+329	34	190	celular para personas mayores	0	12	<750	null	none	
+330	34	191	gimnasia para adultos mayores	0	48	<750	null	none	
+331	34	191	ejercicios de equilibrio	0	51	<750	null	none	
+332	34	0	adulto mayor	76	62	132529	null	MX 23%, CO 16%, AR 11%	
+333	35	192	defensa personal para mujeres	53	54	3327	null	none	
+334	35	192	krav maga	79	63	210736	null	BR 30%, US 11%, DE 8%	
+335	35	192	como defenderse	0	54	<750	null	none	
+336	35	192	artes marciales	78	49	158635	null	ES 21%, MX 13%, CO 13%	
+337	35	193	camaras de seguridad	72	28	67324	+138.5%	MX 32%, ES 18%, CO 14%	
+338	35	193	alarma para casa	57	13	6885	null	none	
+339	35	194	como proteger mi celular	0	37	<750	null	none	
+340	35	194	estafas por internet	65	42	23937	-58.6%	none	
+341	35	194	como saber si me hackearon	0	43	<750	null	none	
+342	35	194	seguridad informatica	68	32	36080	null	ES 40%, AR 20%, DO 10%	
+343	36	195	chatgpt en español	0	34	<750	null	none	
+344	36	195	prompts para chatgpt	70	47	46712	-45.6%	BR 33%, BO 13%, AR 13%	
+345	36	195	inteligencia artificial	95	60	2235732	null	BR 25%, ES 16%, CO 10%	
+346	36	196	ia para emprendedores	62	47	14118	-33.9%	none	
+347	36	196	como ganar dinero con ia	77	52	134822	null	ES 26%, PE 19%, AR 13%	
+348	36	197	n8n	100	70	6730130	null	IN 20%, PK 10%, BR 9%	
+349	36	197	make automatizaciones	0	40	<750	null	none	
+350	36	197	automatizar con ia	79	55	201731	-47.2%	ES 27%, CO 23%, MX 13%	
+351	36	198	como crear imagenes con ia	67	29	31664	null	PE 33%, AR 25%, MX 8%	
+352	36	198	videos con ia	98	43	3650029	null	ES 20%, CO 14%, PE 12%	
+353	37	199	como ser agente inmobiliario	0	22	<750	null	none	
+354	37	199	bienes raices	80	58	235224	null	MX 26%, PE 14%, CO 14%	
+355	37	199	como vender una casa	61	24	12896	null	none	
+356	37	200	como invertir en bienes raices	59	60	9290	+95.6%	none	
+357	37	200	inversion inmobiliaria	66	53	24581	null	none	
+358	37	200	terrenos	0	42	<750	null	none	
+359	37	201	negocio de airbnb	0	10	<750	null	none	
+360	37	201	alquiler de departamentos	0	31	<750	null	none	
+361	37	202	credito hipotecario	66	48	24717	-42.9%	none	
+362	37	202	como comprar una casa	70	47	50721	null	AR 27%, ES 27%, MX 20%	
+363	38	203	como vender por instagram	66	32	27654	null	none	
+364	38	203	instagram para emprendedores	0	29	<750	null	none	
+365	38	204	como hacer anuncios en facebook	60	42	11108	null	none	
+366	38	204	meta ads	100	68	8560578	null	IN 30%, BR 10%, US 8%	
+367	38	205	como crear una tienda online	65	62	24029	+102.5%	none	
+368	38	205	shopify	100	72	10803118	null	PK 14%, US 13%, IN 13%	
+369	38	205	dropshipping	100	71	11399860	null	US 14%, IN 12%, PK 9%	
+370	38	206	como crear una marca personal	71	55	58591	null	PE 41%, MX 18%, US 12%	
+371	38	207	como escribir textos que venden	0	22	<750	null	none	
+372	38	0	emprendimiento	83	41	358435	null	ES 22%, CO 20%, AR 12%	
+373	39	208	intimidad en pareja	0	22	<750	null	none	
+374	39	208	tantra	86	66	591636	null	IN 59%, BR 7%, US 5%	
+375	39	208	orgasmo femenino	0	null	<750	null	none	
+376	39	209	educacion sexual para niños	0	20	<750	null	none	
+377	39	209	sexualidad	73	33	79721	null	ES 23%, AR 12%, MX 12%	
+378	39	210	como aumentar el libido	0	45	<750	null	none	
+379	39	210	bajo deseo sexual	0	null	<750	null	none	
+380	39	210	eyaculacion precoz	0	null	<750	null	none	
+381	39	210	disfuncion erectil	61	60	11635	-33.9%	none	
+382	39	208	como mejorar la vida sexual	0	37	<750	null	none	
+900	14	83	embarazo semana a semana	0	45	<750	null	none	prueba maternidad
+901	14	84	como amamantar	0	16	<750	null	none	prueba maternidad
+902	14	86	papillas para bebes	0	43	<750	null	none	prueba maternidad
+903	14	83	ejercicios para embarazadas	0	32	<750	null	none	prueba maternidad
+904	14	83	sintomas de embarazo	0	40	<750	null	none	prueba maternidad
+905	14	85	colicos bebe	0	45	<750	null	none	prueba maternidad
+906	14	85	dormir bebe	82	49	327675	null	none	prueba maternidad (de matching_terms)
+907	14	84	amamantar	63	46	17342	null	none	prueba maternidad (relacionada)
+908	14	83	yoga tercer trimestre embarazo	59	32	9391	+100.4%	none	prueba maternidad (de matching_terms)
+909	14	83	meditacion embarazo	56	13	5289	null	none	prueba maternidad (de matching_terms)
